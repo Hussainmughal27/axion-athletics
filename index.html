@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AXION Athletic Club — Strength floor, small-group conditioning, and sauna + cold plunge recovery in the Foundry District. Book a 7-day trial pass." />
+  <title>AXION Athletic Club — Strength, Conditioning &amp; Recovery</title>
+
+  <!-- Editorial Athletic Typography: Barlow Condensed + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       NAVIGATION
+  ========================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="AXION Athletic Club Home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">AXION<span class="brand-sub">ATHLETIC CLUB</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#programs">The Club</a>
+        <a href="#quiz">Program Match</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#membership">Membership</a>
+        <a href="#coaches">Coaches</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#schedule" class="btn btn-ghost btn-sm hide-mobile">View Timetable</a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="pass" data-plan="7-Day Trial Pass">
+          Book Free Pass
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-drawer-links" aria-label="Mobile Navigation">
+        <a href="#programs">The Club</a>
+        <a href="#quiz">Program Match</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#membership">Membership</a>
+        <a href="#coaches">Coaches</a>
+        <a href="#faq">FAQ</a>
+        <button type="button" class="btn btn-primary btn-full" data-open-modal="pass" data-plan="7-Day Trial Pass">
+          Book 7-Day Trial Pass
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================== -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero-gym.jpg" alt="Inside AXION Athletic Club strength floor with squat racks and concrete architecture" />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-kicker">FOUNDRY DISTRICT · OPEN DAILY 05:00 – 23:00</p>
+
+        <h1 class="hero-title">
+          SERIOUS TRAINING.<br />
+          NO CROWDED FLOORS.
+        </h1>
+
+        <p class="hero-subtitle">
+          18,500 sq ft of competition strength equipment, 40-meter conditioning turf, and a full sauna &amp; cold plunge recovery suite—capped at 350 members.
+        </p>
+
+        <div class="hero-ctas">
+          <button type="button" class="btn btn-primary btn-lg" data-open-modal="pass" data-plan="7-Day Trial Pass">
+            Claim 7-Day Trial Pass
+          </button>
+          <a href="#quiz" class="btn btn-outline btn-lg">
+            Find Your Program
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-value">4.9 ★</span>
+            <span class="metric-label">620+ Member Reviews</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">14 Racks</span>
+            <span class="metric-label">Calibrated Kilo Plates</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">90°C / 4°C</span>
+            <span class="metric-label">Sauna &amp; Cold Plunge</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">350 Cap</span>
+            <span class="metric-label">Strict Member Limit</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         THE CLUB / TRAINING SPACES
+    ========================================================== -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">THE FACILITY</span>
+          <h2 class="section-title">Built Around Real Training Blocks</h2>
+          <p class="section-desc">
+            Every area has room to move without waiting on equipment—from heavy barbell work to contrast recovery after your session.
+          </p>
+        </div>
+
+        <div class="spaces-grid">
+          <!-- Featured Photo Card: Recovery Suite -->
+          <article class="space-card space-photo reveal">
+            <img src="assets/recovery-suite.jpg" alt="Cedar sauna and illuminated cold plunge pool inside the recovery suite" loading="lazy" />
+            <div class="space-photo-scrim" aria-hidden="true"></div>
+            <div class="space-photo-body">
+              <span class="space-tag">RECOVERY SUITE</span>
+              <h3>Cedar Sauna &amp; 4°C Cold Plunge</h3>
+              <p>
+                Step straight from the gym floor into private Finnish cedar saunas, dual 4°C plunge pools, and heated stone showers.
+              </p>
+              <button type="button" class="text-link" data-open-modal="pass" data-plan="Recovery Suite Trial">
+                Tour the Recovery Suite →
+              </button>
+            </div>
+          </article>
+
+          <!-- Clean Architectural Spec Cards -->
+          <div class="space-stack">
+            <article class="spec-card reveal">
+              <div class="spec-top">
+                <span class="space-tag">STRENGTH FLOOR</span>
+                <span class="spec-num">01</span>
+              </div>
+              <h3>Power Racks, Dumbbells &amp; Plate-Loaded Machines</h3>
+              <p>
+                Fourteen full squat stations, deadlift platforms, calibrated plates up to 25 kg, and dumbbells running to 60 kg.
+              </p>
+              <div class="spec-footer">
+                <span>Open 05:00 – 23:00</span>
+                <button type="button" class="text-link" data-open-modal="pass" data-plan="Strength Floor Trial">Book Walkthrough →</button>
+              </div>
+            </article>
+
+            <article class="spec-card reveal">
+              <div class="spec-top">
+                <span class="space-tag">TURF &amp; ENGINE</span>
+                <span class="spec-num">02</span>
+              </div>
+              <h3>40m Sled Lane, SkiErgs &amp; Conditioning Heats</h3>
+              <p>
+                Built for Hyrox prep, sled pushes, kettlebell conditioning, and interval work coached in small groups capped at 14 people.
+              </p>
+              <div class="spec-footer">
+                <span>14-Person Class Cap</span>
+                <a href="#schedule" class="text-link">See Class Times →</a>
+              </div>
+            </article>
+
+            <article class="spec-card reveal">
+              <div class="spec-top">
+                <span class="space-tag">PRIVATE COACHING</span>
+                <span class="spec-num">03</span>
+              </div>
+              <h3>1-on-1 Coaching &amp; Body Composition Scans</h3>
+              <p>
+                Work directly with a strength coach on form, 12-week training blocks, realistic nutrition targets, and quarterly InBody checks.
+              </p>
+              <div class="spec-footer">
+                <span>By Appointment</span>
+                <button type="button" class="text-link" data-open-modal="pass" data-plan="1-on-1 Coaching Consult">Book Consult →</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3-STEP PROGRAM MATCH QUIZ
+    ========================================================== -->
+    <section class="section section-alt" id="quiz">
+      <div class="container">
+        <div class="quiz-shell reveal">
+          <div class="quiz-header">
+            <span class="eyebrow">PROGRAM MATCH</span>
+            <h2 class="section-title">Not Sure Where to Start?</h2>
+            <p class="section-desc">
+              Pick your goal, schedule, and preferred coaching style to see which membership and weekly routine fits best.
+            </p>
+            <div class="quiz-progress" aria-label="Quiz Progress">
+              <div class="quiz-progress-bar" id="quizProgressBar"></div>
+            </div>
+            <div class="quiz-step-label" id="quizStepLabel">STEP 1 OF 3 · YOUR GOAL</div>
+          </div>
+
+          <div class="quiz-body" id="quizBody">
+            <!-- Populated by js/main.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         WEEKLY CLASS SCHEDULE
+    ========================================================== -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">CLASS SCHEDULE</span>
+          <h2 class="section-title">Weekly Small-Group Timetable</h2>
+          <p class="section-desc">
+            Sessions are capped at 14 spots so coaches can adjust technique, pacing, and weights for every person in the room.
+          </p>
+        </div>
+
+        <div class="schedule-controls reveal">
+          <div class="day-tabs" role="tablist" aria-label="Select Day of Week" id="dayTabs">
+            <button type="button" class="day-tab active" data-day="Mon" role="tab" aria-selected="true">Mon</button>
+            <button type="button" class="day-tab" data-day="Tue" role="tab" aria-selected="false">Tue</button>
+            <button type="button" class="day-tab" data-day="Wed" role="tab" aria-selected="false">Wed</button>
+            <button type="button" class="day-tab" data-day="Thu" role="tab" aria-selected="false">Thu</button>
+            <button type="button" class="day-tab" data-day="Fri" role="tab" aria-selected="false">Fri</button>
+            <button type="button" class="day-tab" data-day="Sat" role="tab" aria-selected="false">Sat</button>
+          </div>
+
+          <div class="discipline-filters" role="group" aria-label="Filter by Class Type" id="disciplineFilters">
+            <button type="button" class="filter-pill active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="strength">Strength</button>
+            <button type="button" class="filter-pill" data-filter="conditioning">Conditioning</button>
+            <button type="button" class="filter-pill" data-filter="combat">Boxing &amp; Mobility</button>
+            <button type="button" class="filter-pill" data-filter="recovery">Recovery</button>
+          </div>
+        </div>
+
+        <div class="schedule-grid" id="scheduleGrid" aria-live="polite">
+          <!-- Populated by js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MEMBERSHIP PRICING
+    ========================================================== -->
+    <section class="section section-alt" id="membership">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">MEMBERSHIP</span>
+          <h2 class="section-title">Clear Pricing. Cancel Anytime.</h2>
+          <p class="section-desc">
+            No joining fees or hidden annual maintenance charges. Start with a free 7-day pass before choosing a plan.
+          </p>
+
+          <div class="billing-toggle-wrap">
+            <span class="billing-label active" id="labelMonthly">Monthly</span>
+            <button type="button" class="billing-switch" id="billingToggle" role="switch" aria-checked="false" aria-label="Toggle annual billing discount">
+              <span class="billing-knob"></span>
+            </button>
+            <span class="billing-label" id="labelAnnual">
+              Annual <span class="save-badge">Save 20%</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <div class="pricing-top">
+              <span class="tier-tag">GYM FLOOR ONLY</span>
+              <h3>Open Club</h3>
+              <p class="tier-desc">Full daily access to the strength floor, conditioning turf, and locker suites.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="89" data-annual="71">89</span>
+              <span class="period">/mo</span>
+            </div>
+            <p class="billing-note" data-monthly-note="Month-to-month · No contract" data-annual-note="$852/yr · Save $216 annually">
+              Month-to-month · No contract
+            </p>
+            <ul class="pricing-features">
+              <li>Open gym &amp; turf access (05:00 – 23:00)</li>
+              <li>Quarterly InBody composition scan</li>
+              <li>Fresh towel &amp; digital locker service</li>
+              <li>2-hour validated garage parking</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full" data-open-modal="pass" data-plan="Open Club ($89/mo)">
+              Start 7-Day Trial
+            </button>
+          </article>
+
+          <article class="pricing-card pricing-featured reveal">
+            <div class="popular-pill">MOST CHOSEN</div>
+            <div class="pricing-top">
+              <span class="tier-tag">CLASSES + RECOVERY</span>
+              <h3>All-Access</h3>
+              <p class="tier-desc">Unlimited small-group classes plus daily Finnish sauna and 4°C cold plunge access.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="139" data-annual="111">139</span>
+              <span class="period">/mo</span>
+            </div>
+            <p class="billing-note" data-monthly-note="Month-to-month · No contract" data-annual-note="$1,332/yr · Save $336 annually">
+              Month-to-month · No contract
+            </p>
+            <ul class="pricing-features">
+              <li>Everything in Open Club</li>
+              <li>Unlimited group classes (14-person cap)</li>
+              <li>Unlimited sauna &amp; cold plunge suite</li>
+              <li>Recovery compression lounge</li>
+              <li>2 guest passes each month</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-full" data-open-modal="pass" data-plan="All-Access ($139/mo)">
+              Claim 7-Day Pass
+            </button>
+          </article>
+
+          <article class="pricing-card reveal">
+            <div class="pricing-top">
+              <span class="tier-tag">PERSONAL COACHING</span>
+              <h3>Private</h3>
+              <p class="tier-desc">Dedicated 1-on-1 training sessions paired with custom programming and nutrition check-ins.</p>
+            </div>
+            <div class="pricing-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="279" data-annual="223">279</span>
+              <span class="period">/mo</span>
+            </div>
+            <p class="billing-note" data-monthly-note="Month-to-month · No contract" data-annual-note="$2,676/yr · Save $672 annually">
+              Month-to-month · No contract
+            </p>
+            <ul class="pricing-features">
+              <li>Everything in All-Access</li>
+              <li>4 private 1-on-1 coaching sessions/mo</li>
+              <li>Written 12-week training &amp; macro plan</li>
+              <li>Monthly movement &amp; mobility check</li>
+              <li>Dedicated personal gear locker</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-full" data-open-modal="pass" data-plan="Private Coaching ($279/mo)">
+              Book Private Consult
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         COACHES & MEMBER NOTES
+    ========================================================== -->
+    <section class="section" id="coaches">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">COACHING TEAM</span>
+          <h2 class="section-title">Experienced Coaches on the Floor Every Day</h2>
+          <p class="section-desc">
+            Work with coaches who actually program, spot, and stay on the gym floor—not automated videos on a screen.
+          </p>
+        </div>
+
+        <div class="coaches-grid">
+          <article class="coach-card reveal">
+            <div class="coach-meta-row">
+              <span class="coach-role">HEAD STRENGTH COACH · CSCS</span>
+              <span class="coach-exp">11 YRS EXP</span>
+            </div>
+            <h3>Tariq Mahmood</h3>
+            <p>Former powerlifting coach focused on squat and deadlift mechanics, progressive hypertrophy, and building strength without joint pain.</p>
+          </article>
+
+          <article class="coach-card reveal">
+            <div class="coach-meta-row">
+              <span class="coach-role">CONDITIONING &amp; RECOVERY</span>
+              <span class="coach-exp">8 YRS EXP</span>
+            </div>
+            <h3>Hannah Kowalski</h3>
+            <p>Competitive endurance athlete leading our Hyrox engine blocks, pacing strategy, and breath-guided sauna and cold plunge sessions.</p>
+          </article>
+
+          <article class="coach-card reveal">
+            <div class="coach-meta-row">
+              <span class="coach-role">BOXING &amp; MOBILITY</span>
+              <span class="coach-exp">9 YRS EXP</span>
+            </div>
+            <h3>Jordan Reyes</h3>
+            <p>Combines technical bag work, kettlebell conditioning, and shoulder/hip mobility drills for busy professionals and athletes.</p>
+          </article>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="quote-card reveal">
+            <p>“I switched from a big commercial gym six months ago. Never waiting for a squat rack at 6 PM completely changed how consistent I am.”</p>
+            <footer><strong>Samir Patel</strong> · Open Club Member</footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal">
+            <p>“The 14-person class cap makes a huge difference. Hannah actually watches your pacing and Tariq fixed my deadlift setup in week one.”</p>
+            <footer><strong>Nadia Benali</strong> · All-Access Member</footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal">
+            <p>“Doing 20 minutes in the sauna and cold plunge right after heavy legs is my favorite part of the week. Clean, quiet, no nonsense.”</p>
+            <footer><strong>Chris Callahan</strong> · Private Member</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FAQ & LOCATION
+    ========================================================== -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal">
+          <span class="eyebrow">VISIT &amp; FAQ</span>
+          <h2 class="section-title">Common Questions</h2>
+          <p class="section-desc">
+            Want to see the floor in person first? Drop by during staffed hours or reserve a 7-day pass online.
+          </p>
+
+          <div class="club-card">
+            <h4>AXION — Foundry District</h4>
+            <p>740 Foundry District Blvd, Suite 100</p>
+            <div class="club-meta">
+              <div><strong>Mon – Fri:</strong> 05:00 – 23:00</div>
+              <div><strong>Sat – Sun:</strong> 06:30 – 21:00</div>
+              <div><strong>Front Desk:</strong> (555) 284-9012</div>
+            </div>
+            <button type="button" class="btn btn-primary btn-full" data-open-modal="pass" data-plan="Club Tour + 7-Day Pass">
+              Schedule a Tour
+            </button>
+          </div>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Do I need prior lifting experience to join?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel open">
+              <p>No. New members start with a 30-minute onboarding walkthrough to go over movement basics, rack setup, and how to scale weights comfortably in classes.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What does the free 7-day pass include?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>You get seven full days of gym floor access, up to two small-group classes, an optional InBody scan, and access to the sauna and cold plunge suite.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Are there contracts or cancellation fees?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>None on monthly plans. You can pause your membership for travel or cancel anytime with 14 days’ notice before your billing date.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Why is membership capped at 350 people?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Oversold gyms ruin evening workouts. Keeping membership capped guarantees open racks, space on the turf, and zero lines for the showers or cold plunge.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do I need to bring my own towels or lock?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>No—fresh bath and workout towels, digital keypad lockers, and 2-hour validated garage parking are included with every membership.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">AXION<span class="brand-sub">ATHLETIC CLUB</span></span>
+        <p>740 Foundry District Blvd · Open 05:00 – 23:00 weekdays, 06:30 – 21:00 weekends.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#programs">The Club</a>
+        <a href="#quiz">Program Match</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#membership">Membership</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-meta">
+        <span>© <span id="currentYear">2026</span> AXION Athletic Club</span>
+        <span>Built by <strong>Horizon Web Studio</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       STICKY MOBILE CTA BAR
+  ========================================================== -->
+  <div class="mobile-sticky-cta">
+    <button type="button" class="btn btn-primary btn-full" data-open-modal="pass" data-plan="7-Day Trial Pass">
+      Claim 7-Day Trial Pass
+    </button>
+  </div>
+
+  <!-- =========================================================
+       7-DAY PASS BOOKING MODAL
+  ========================================================== -->
+  <div class="modal-backdrop" id="passModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+
+      <div id="modalFormState">
+        <span class="eyebrow">FREE 7-DAY PASS</span>
+        <h3 id="modalTitle">Reserve Your Trial Pass</h3>
+        <p class="modal-desc">Leave your details below and our front desk will email your digital entry pass and tour times.</p>
+
+        <form id="passForm" novalidate>
+          <div class="form-group">
+            <label for="memberName">Full Name</label>
+            <input type="text" id="memberName" name="name" placeholder="Jordan Lee" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="memberEmail">Email Address</label>
+              <input type="email" id="memberEmail" name="email" placeholder="jordan@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="memberPhone">Phone Number</label>
+              <input type="tel" id="memberPhone" name="phone" placeholder="(555) 234-8910" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="selectedTrack">Selected Option</label>
+            <input type="text" id="selectedTrack" name="plan" value="7-Day Trial Pass" readonly />
+          </div>
+
+          <p class="form-error" id="formError" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn-primary btn-full btn-lg">
+            Confirm Trial Pass
+          </button>
+        </form>
+      </div>
+
+      <div id="modalSuccessState" hidden>
+        <div class="success-badge" aria-hidden="true">✓</div>
+        <h3>You’re on the List</h3>
+        <p class="modal-desc" id="successSummary">
+          Your 7-day trial pass has been reserved.
+        </p>
+        <button type="button" class="btn btn-outline btn-full" id="modalDoneBtn">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
